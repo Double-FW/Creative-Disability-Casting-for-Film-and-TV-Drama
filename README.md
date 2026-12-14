@@ -161,10 +161,18 @@ This repository is licensed CC BY 4.0 (see LICENSE). Use and adaptation are perm
 
 ---
 
-## About the author
+## About the authors
+
+Zak Ford-Williams is an award-winning-production actor working across television, theatre and audio, with credits including Netflix's Bridgerton, The Hardacres, BBC's Better and the BAFTA-winning comedy Mobility. His theatre work includes acclaimed performances as Joseph Merrick in The Real and Imagined History of the Elephant Man and the title role in Richard III. As a disabled actor with cerebral palsy, he champions authentic disability representation and the creative opportunities that inclusive casting brings to storytelling.
 
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
+
+Diane Urban is New York Council Chair and Senior Gaming Advisor at the Geena Davis Institute, with extensive experience in digital media, educational technology and inclusive entertainment. A former Disney digital producer, she has led the development of award-winning interactive experiences for organisations including Disney, Pokémon and General Mills. Her work brings together technology, education and inclusive design to support more representative and engaging digital experiences.
 
 ## About Double FW Ltd
 
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
+
+## About Geena Davis Institute
+
+Founded in 2004 by Academy Award-winning actor Geena Davis, the Geena Davis Institute is a research-driven organisation dedicated to improving representation and reducing bias in entertainment and media. Through research, industry collaboration and practical guidance, it advances authentic portrayals across gender, race, disability, age, LGBTQIA+ identities and body diversity, helping content creators tell more inclusive stories.
