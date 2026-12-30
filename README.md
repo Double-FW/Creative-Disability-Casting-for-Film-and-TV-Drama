@@ -9,12 +9,31 @@ Core use cases: talent discovery, casting evaluation, script analysis, and produ
 ---
 
 ## Quick links (top-level files)
-- AGENTS.md — Agent policy document, rules, machine-readable schemas and audit/observability guidance (agent-run rules and required fields).
-- Creative Disability Casting Guidelines.md — Human-readable practical guidance and recommended creative workflows.
-- Creative_Disability_Casting_Reference.md — Detailed reference materials, terminology, evidence sources and examples.
-- Publicity Guidance_ Telling the Disability Story of a Production.md — Guidance for public communications and responsible storytelling.
-- Studio Policies and Commitments (UK and US).md — Suggested studio-level policy templates and legal/commitment considerations.
-- LICENSE — Project license (CC BY 4.0).
+
+- [Creative Disability Casting Guidelines](Creative%20Disability%20Casting%20Guidelines.md) — canonical creative principles and practical guidance.
+- [Creative Disability Casting Reference](Creative_Disability_Casting_Reference.md) — supporting approaches, research leads, examples and evidence limitations.
+- [Publicity guidance](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md) — responsible production storytelling.
+- [Studio policies and commitments](Studio%20Policies%20and%20Commitments%20%28UK%20and%20US%29.md) — external positions and research context; check currency and applicability with the relevant organisation.
+- [AGENTS.md](AGENTS.md) — repository agent policy, rules, schemas and audit guidance.
+- [LICENSE](LICENSE) — licence file; see the licence note below.
+
+## Find casting, production and publicity practices
+
+Use this navigation view to select the appropriate source, not as a new set of casting rules or a certification checklist. The creative guidelines own the principles; the reference supplies suggested methods and evidence routes. The publicity guide owns its own practitioner guidance, while AGENTS.md specifies agent policy. Record the actual source revision, human decision owner and evidence limitations.
+
+| Practice or stage | What to explore | Source and evidence route |
+| --- | --- | --- |
+| Creative development and character | How casting alters meaning; incidental disability, range and complexity | [Creative principles and ten points](Creative%20Disability%20Casting%20Guidelines.md); [thematic cross-reference](Creative_Disability_Casting_Reference.md#thematic-cross-reference-to-the-guidelines) |
+| Script, adaptation and historical research | Essential and adaptable characteristics, source context, uncertainty | [Script analysis](Creative_Disability_Casting_Reference.md#script-analysis-characteristics-and-interpretive-questions); [historical research](Creative_Disability_Casting_Reference.md#historical-context-and-research-leads) |
+| Talent discovery and auditions | Accessible search and audition routes; evidence rather than assumptions | [Talent discovery](Creative_Disability_Casting_Reference.md#talent-discovery-resources-and-search-context); [production review questions](Creative_Disability_Casting_Reference.md#production-review-questions-and-possible-evidence) |
+| Consultation and production | Relevant expertise, scope, access arrangements and department responsibilities | [Consultancy brief](Creative_Disability_Casting_Reference.md#consultancy-brief-areas-to-consider); [production review questions](Creative_Disability_Casting_Reference.md#production-review-questions-and-possible-evidence) |
+| Casting decision and review | Separate evidence, interpretation, recommendation and human decision | [Decision-record fields](Creative_Disability_Casting_Reference.md#suggested-decision-record-fields); [agent policy and schema](AGENTS.md) |
+| Publicity permission and ownership | Agree what the performer wishes to tell, disclosure boundaries and review | [Permission, ownership and boundaries](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md#3-permission-ownership-and-boundaries) |
+| Publicity creative brief | Lead with talent, craft, character and the creative story | [Starting the brief](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md#4-starting-the-publicity-brief); [brief template](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md#16-publicity-brief-template) |
+| Publicity assets and release | Accessible formats, framing, consent and review before publication | [Accessible publicity](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md#12-formats-assets-and-accessible-publicity); [opportunity review](Publicity%20Guidance_%20Telling%20the%20Disability%20Story%20of%20a%20Production.md#17-opportunity-review-before-publication) |
+| Studio policy and commitments | Check the specific organisation, date, remit and applicability | [Studio policy source collection](Studio%20Policies%20and%20Commitments%20%28UK%20and%20US%29.md); [evidence status and currency](Creative_Disability_Casting_Reference.md#evidence-status-and-currency) |
+
+For retrieval, use the linked source sections rather than indexing this table as independent requirements. The reference contains illustrative cases, discovery leads and claims requiring verification, not evidence of suitability, availability or performer consent. Do not infer disability, diagnosis or access needs from performance, appearance or biography. An agent may support preparation; named humans own casting and portrayal decisions, and performers retain control over disclosure. No actual casting approval, audience evaluation or publicity release is established by using these documents.
 
 ---
 
@@ -157,7 +176,7 @@ This is a minimal example showing required fields; agents must validate produced
 ---
 
 ## License
-This repository is licensed CC BY 4.0 (see LICENSE). Use and adaptation are permitted with attribution; consult the LICENSE for details.
+Earlier README wording and the current AGENTS.md metadata describe CC BY 4.0, but the [LICENSE](LICENSE) file contains the GNU Affero General Public License, version 3. The repository maintainer needs to confirm the intended licence before downstream reuse or redistribution relies on either description. This navigation update does not change the licence file or grant additional rights.
 
 ---
 
